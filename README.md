@@ -3,7 +3,7 @@ Ancient Prophecy designed for Our Times - now available using [pip install Bible
 
 Version 2.0 allows verses to be grouped together using one or many "subjects." Easily managed as well as shared via the new HTML report. 
 
-The [video](https://youtube.com/shorts/pDHX4phEghs?feature=share) reviews key features and functions.
+The [video](https://youtube.com/shorts/y9erSYsQ0ZI?feature=share) reviews key features and functions.
 
 We've also a very interesting (ever if I do say ...) [FastPath](https://www.youtube.com/shorts/_XdGfegEiEc) feature that you may be inspired to use in your own TUI-Taming 'Ops as well.
 
